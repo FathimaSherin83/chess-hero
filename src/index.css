@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+
+  margin:0;
+
+  background:#050505;
+
+  overflow-x:hidden;
+
+  color:white;
+
+  font-family:Poppins,sans-serif;
+}
+
+/* Custom Scrollbar */
+
+::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#0b0b0b;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#D4AF37;
+
+border-radius:20px;
+
+}
+
+::selection{
+
+background:#D4AF37;
+
+color:black;
+
+}
